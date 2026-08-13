@@ -13,8 +13,8 @@ main{
 
 }
 .displaybox{
-   background-color:rgb(195, 190, 190);
-   width: 360px;
+       background-color:rgb(195, 190, 190);
+    width: 360px;
    height: 100px;
    display:flex;
    justify-content:right;
@@ -23,6 +23,7 @@ main{
    border-bottom: 8px solid black;
     cursor: pointer;
     border-radius: 15px;
+    color: black;
 
 }
 

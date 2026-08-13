@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', () => {
         displaybox.textContent = text;
         // visually distinguish an error line from a normal result,
         // without touching the CSS file
-        displaybox.style.color = isError ? '#c0392b' : 'white';
+        displaybox.style.color = isError ? '#c0392b' : 'black';
         displaybox.style.fontSize = isError ? '18px' : '';
     }
 
